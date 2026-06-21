@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shay Deck</title>
+<style>
+body {
+ margin:0;
+ font-family:system-ui,sans-serif;
+ background:linear-gradient(135deg,#0f172a,#581c87,#111827);
+ color:white;
+}
+.hero {
+ text-align:center;
+ padding:80px 20px;
+}
+.hero h1 {
+ font-size:4rem;
+ margin:0;
+ background:linear-gradient(90deg,#fbbf24,#f472b6,#60a5fa);
+ -webkit-background-clip:text;
+ color:transparent;
+}
+.hero p {opacity:.8;}
+.grid {
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+ gap:24px;
+ padding:40px;
+}
+.card {
+ background:rgba(255,255,255,.08);
+ border:1px solid rgba(255,255,255,.15);
+ border-radius:24px;
+ overflow:hidden;
+ backdrop-filter:blur(12px);
+ transition:.25s;
+}
+.card:hover {transform:translateY(-8px) scale(1.02);}
+.card img {width:100%; display:block;}
+.info {padding:16px;}
+span {
+ background:gold;
+ color:black;
+ padding:4px 10px;
+ border-radius:999px;
+ font-size:.8rem;
+}
+</style>
+</head>
+<body>
+<section class="hero">
+<h1>✨ Shay Deck ✨</h1>
+<p>The complete collection of legendary Shaylen trading cards.</p>
+</section>
+<div class="grid">
+
+    <div class="card">
+      <img src="images/card_1.jpeg" alt="Silly Shaylen">
+      <div class="info">
+        <h3>Silly Shaylen</h3>
+        <span>Basic</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="images/card_2.jpeg" alt="Beaver Shaylen">
+      <div class="info">
+        <h3>Beaver Shaylen</h3>
+        <span>Rare</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="images/card_3.jpeg" alt="Sandy Shaylen">
+      <div class="info">
+        <h3>Sandy Shaylen</h3>
+        <span>Rare</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="images/card_4.jpeg" alt="Panda Shaylen">
+      <div class="info">
+        <h3>Panda Shaylen</h3>
+        <span>Rare</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="images/card_5.jpeg" alt="Cheesin' Shaylen">
+      <div class="info">
+        <h3>Cheesin' Shaylen</h3>
+        <span>Rare</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="images/card_6.jpeg" alt="Princess Shaylen">
+      <div class="info">
+        <h3>Princess Shaylen</h3>
+        <span>Secret Rare</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="images/card_7.jpeg" alt="Pickle Shaylen">
+      <div class="info">
+        <h3>Pickle Shaylen</h3>
+        <span>Rare</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="images/card_8.jpeg" alt="Dragon Shaylen">
+      <div class="info">
+        <h3>Dragon Shaylen</h3>
+        <span>Secret Rare</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="images/card_9.jpeg" alt="Bald Shaylen">
+      <div class="info">
+        <h3>Bald Shaylen</h3>
+        <span>Basic</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="images/card_10.jpeg" alt="Shuggie">
+      <div class="info">
+        <h3>Shuggie</h3>
+        <span>Secret Rare</span>
+      </div>
+    </div>
+
+</div>
+</body>
+</html>
